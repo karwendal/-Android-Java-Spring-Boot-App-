@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#f9f9f9">
+
+    <com.newbee.mall.widget.SimpleToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="44dp" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 选择地址 -->
+            <LinearLayout
+                android:id="@+id/layout_address"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="15dp"
+                android:background="@color/white"
+                android:layout_marginBottom="10dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="选择收货地址"
+                    android:textSize="16sp"
+                    android:textColor="#333"
+                    android:paddingBottom="10dp" />
+
+                <Spinner
+                    android:id="@+id/spinner_address"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+            </LinearLayout>
+
+            <!-- 商品列表 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="购买商品"
+                android:textSize="16sp"
+                android:textColor="#333"
+                android:padding="15dp"
+                android:background="@color/white" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_goods"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/white" />
+
+            <!-- 支付方式 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="15dp"
+                android:background="@color/white"
+                android:layout_marginTop="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="选择支付方式"
+                    android:textSize="16sp"
+                    android:textColor="#333"
+                    android:paddingBottom="10dp" />
+
+                <RadioGroup
+                    android:id="@+id/radio_payment"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <RadioButton
+                        android:id="@+id/pay_alipay"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="支付宝支付"
+                        android:textSize="15sp"
+                        android:checked="true" />
+
+                    <RadioButton
+                        android:id="@+id/pay_wechat"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="微信支付"
+                        android:textSize="15sp" />
+
+                    <RadioButton
+                        android:id="@+id/pay_face"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="颜值支付"
+                        android:textSize="15sp" />
+
+                    <RadioButton
+                        android:id="@+id/pay_card"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="银行卡支付"
+                        android:textSize="15sp" />
+
+                    <RadioButton
+                        android:id="@+id/pay_butt"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="王海洲的屁股"
+                        android:textSize="15sp" />
+
+                </RadioGroup>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- 底部金额 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:paddingStart="15dp"
+        android:paddingEnd="15dp"
+        android:background="@color/white"
+        android:elevation="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="合计："
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_total"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textSize="20sp"
+            android:textColor="#F63515" />
+
+        <Button
+            android:id="@+id/btn_create_order"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:backgroundTint="@color/primary"
+            android:text="结算"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+</LinearLayout>

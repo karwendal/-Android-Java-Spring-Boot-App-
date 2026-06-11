@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1baeae</color>
+    <color name="primary_dark">#159696</color>
+    <color name="primary_light">#6bd8d8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_primary">#222333</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="price_red">#F63515</color>
+    <color name="background">#F8F8F8</color>
+    <color name="divider">#e9e9e9</color>
+    <color name="bottom_nav_active">@color/primary</color>
+    <color name="bottom_nav_inactive">#666666</color>
+</resources>

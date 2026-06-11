@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 购物袋主体 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,22c-4.4,0 -8,3.6 -8,8v6H38c-2.2,0 -4,1.8 -4,4v34c0,2.2 1.8,4 4,4h32c2.2,0 4,-1.8 4,-4V40c0,-2.2 -1.8,-4 -4,-4h-8v-6c0,-4.4 -3.6,-8 -8,-8zM54,26c2.2,0 4,1.8 4,4v6h-8v-6c0,-2.2 1.8,-4 4,-4z" />
+    <!-- 购物袋提手装饰 - 左弧 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,44 Q46,42 54,44" />
+    <!-- 购物袋提手装饰 - 右弧 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,44 Q62,42 70,44" />
+    <!-- 购物袋上的"new"字母点缀（简化） -->
+    <path
+        android:fillColor="#1baeae"
+        android:pathData="M47,62c-1,0 -1.6,0.6 -1.8,1.2L45,63h-2.2l0.1,-0.4c0,-1.4 1,-2.6 2.7,-2.6c1.6,0 2.6,1 2.6,2.4c0,1.8 -2.6,3 -4.2,4l5.2,0v1.2h-8.4l0,-0.6c1.8,-1.6 4.8,-3.2 4.8,-4.6c0,-0.8 -0.4,-1.2 -1.2,-1.2z" />
+    <path
+        android:fillColor="#1baeae"
+        android:pathData="M55.5,59l3.2,6.8l3.2,-6.8h2.2l-4.8,9.4h-1.2l-4.8,-9.4z" />
+</vector>
